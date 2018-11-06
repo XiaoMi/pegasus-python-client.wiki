@@ -1,1 +1,1 @@
-https://github.com/XiaoMi/pegasus/wiki/Python%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%96%87%E6%A1%A3
+[Python客户端文档](https://github.com/XiaoMi/pegasus/wiki/Python%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%96%87%E6%A1%A3)
